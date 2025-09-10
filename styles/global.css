@@ -1,0 +1,48 @@
+/* @font-face {
+    font-family: "Shadows Into Light", cursive  ;
+} */
+
+
+:root{
+--cor-lilas-escuro: #673AB7;
+--cor-lilas-claro: #9575CD;
+--cor-branco: #fff;
+
+--tamanho-fonte-lg: 300px;
+--tamanho-fonte-md: 600px
+
+--borda: 2px solid var(var(--cor-lilas-claro));
+--borda-arredondada: 2px;
+
+}
+
+body{
+background-color: var(--cor-lilas-claro);
+
+}
+    .formulario-campos {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    
+    }
+
+    .formulario-calc{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .formulario-calc > input {
+        font-family:  "Shadows Into Light", cursive;
+            height: 35px;
+            width: 80%;
+        border: 2px solid var(--cor-lilas-escuro);
+            color: var(--cor-lilas-claro);
+            font-size: var(--tamanho-fonte-sm);
+            border-radius: var(--borda-arredondada);
+        
+        }

@@ -1,0 +1,59 @@
+main{
+background-color: var(--cor-lilas-claro);
+min-height: 100vh;
+width: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+}
+
+form{
+    background-color: var(--cor-branco);
+    height: 300px;
+    width: 500px;
+    display: flex;
+flex-direction: column; 
+align-items: center;   
+justify-content: center;
+gap: 15px;
+max-width: 350px;
+}
+
+
+#simple-calc > h2{
+    font-family: "Shadows Into Light", cursive;
+display: flex;
+justify-content: center;
+color: var(--cor-lilas-escuro);
+background-color: var(--cor-branco);
+padding: 15px;
+margin: 0%;
+}
+
+#escolha-conta{
+    font-family:  "Shadows Into Light", cursive;
+    border: var(--borda);
+    height: 35px;
+    width:80%;
+border: 2px solid var(--cor-lilas-escuro);
+    font-size: var(--tamanho-fonte-sm);
+    border-radius: var(--borda-arredondada);
+
+}
+
+.calc-botao{
+background-color:var(--cor-lilas-claro);
+border: var(--borda-arredondada);
+border: none;
+color: var(--cor-branco);
+height: 35px;
+width: 70%;
+}
+
+p{
+font-family: "Shadows Into Light", cursive;
+font-size: small;
+
+}
